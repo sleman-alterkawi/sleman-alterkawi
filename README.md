@@ -1,16 +1,27 @@
-## Hi there 👋
+# 👋 Hi, I'm Suleyman Alterkawi
 
-<!--
-**sleman-alterkawi/sleman-alterkawi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Analyst | MEAL & Information Systems Specialist | Power BI | Python | SQL
 
-Here are some ideas to get you started:
+I am a data and analytics professional with 10+ years of experience supporting humanitarian and development programmes across Syria, Türkiye, and global operations. I specialise in MEAL information systems, data pipelines, impact analysis, and decision-support dashboards for NGOs and international organisations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔍 What I Work On
+- Humanitarian data analysis & needs assessments
+- MEAL systems (CommCare, KoBo, SQL, Power BI)
+- Data pipelines (ETL) for multi-country programmes
+- Impact evaluation & monitoring frameworks
+- Evidence-based reporting for donors (USAID, ECHO, EU)
+
+## 🛠️ Tools & Technologies
+- **Languages:** Python, SQL
+- **Analytics:** Power BI, Excel (advanced)
+- **Data Collection:** CommCare, KoBo Toolbox
+- **Databases:** PostgreSQL, MySQL
+- **Methods:** Descriptive & inferential analysis, regression, indicator frameworks
+- **Domains:** Humanitarian response, displacement, protection, GBV, food security
+
+## 🌍 Regional Experience
+Syria | Türkiye | MENA | Global humanitarian operations
+
+## 📫 Contact
+- LinkedIn: https://www.linkedin.com/in/suleyman-alterkav%C4%B1-0578672a/
+- Email: sleman-terkawi@hotmail.com
